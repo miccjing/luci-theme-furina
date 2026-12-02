@@ -1,0 +1,324 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: fr\n"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "%d cores"
+msgstr "%d cœurs"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "%d min"
+msgstr "%d min"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "%d on Wi-Fi"
+msgstr "%d en Wi-Fi"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "%d s average"
+msgstr "Moyenne sur %d s"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "%dd %dh"
+msgstr "%d j %d h"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "%dh %dm"
+msgstr "%d h %d min"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "%ds ago"
+msgstr "il y a %d s"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "%s device"
+msgstr "Appareil %s"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "%s left"
+msgstr "%s restant"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "<1 min"
+msgstr "<1 min"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Appearance"
+msgstr "Apparence"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Auto"
+msgstr "Auto"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Cache"
+msgstr "Cache"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Camera"
+msgstr "Caméra"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "click to switch"
+msgstr "cliquer pour changer"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Collapse sidebar"
+msgstr "Réduire la barre latérale"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Computer"
+msgstr "Ordinateur"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Connected over Wi-Fi"
+msgstr "Connecté en Wi-Fi"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Connections"
+msgstr "Connexions"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "CPU"
+msgstr "CPU"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Dark"
+msgstr "Sombre"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Device speeds"
+msgstr "Débit des appareils"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Device speeds use existing traffic statistics. Only traffic observed by this router is included."
+msgstr "Le débit utilise les statistiques de trafic existantes. Seul le trafic observé par ce routeur est inclus."
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "DHCP client"
+msgstr "Client DHCP"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "DHCP lease"
+msgstr "Bail DHCP"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Discovered devices"
+msgstr "Appareils détectés"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Download"
+msgstr "Réception"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Expand sidebar"
+msgstr "Développer la barre latérale"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Free"
+msgstr "Libre"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Game console"
+msgstr "Console de jeu"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Gateway"
+msgstr "Passerelle"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Hide detailed status"
+msgstr "Masquer l’état détaillé"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Interfaces"
+msgstr "Interfaces"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Known to this router"
+msgstr "Appareils connus du routeur"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "LAN IP"
+msgstr "IP LAN"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Language"
+msgstr "Langue"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Light"
+msgstr "Clair"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Live Traffic"
+msgstr "Trafic en direct"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Load average"
+msgstr "Charge moyenne"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Log out"
+msgstr "Se déconnecter"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Manage"
+msgstr "Gérer"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "May include offline devices."
+msgstr "Peut inclure des appareils hors ligne."
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Memory"
+msgstr "Mémoire"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Menu"
+msgstr "Menu"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Neighbor entry"
+msgstr "Entrée de voisinage"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Network devices"
+msgstr "Périphériques réseau"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "No devices yet"
+msgstr "Aucun appareil pour l’instant"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Now"
+msgstr "Maintenant"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "of %s max"
+msgstr "sur %s max"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Offline"
+msgstr "Hors ligne"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Online"
+msgstr "En ligne"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Overview"
+msgstr "Vue d’ensemble"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Phone"
+msgstr "Téléphone"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "PPPoE"
+msgstr "PPPoE"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Printer"
+msgstr "Imprimante"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Private"
+msgstr "Privée"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Randomised MAC address"
+msgstr "Adresse MAC aléatoire"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Resources"
+msgstr "Ressources"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Show detailed status"
+msgstr "Afficher l’état détaillé"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Since %s"
+msgstr "Depuis le %s"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Smart device"
+msgstr "Objet connecté"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Speaker"
+msgstr "Enceinte"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Static address"
+msgstr "Adresse statique"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Storage"
+msgstr "Stockage"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Tablet"
+msgstr "Tablette"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Temperature"
+msgstr "Température"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Total received"
+msgstr "Total reçu"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Total sent"
+msgstr "Total envoyé"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Traffic interface"
+msgstr "Interface du trafic"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "TV"
+msgstr "TV"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Unavailable"
+msgstr "Indisponible"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Unknown device"
+msgstr "Appareil inconnu"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Unmanaged"
+msgstr "Non géré"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Upload"
+msgstr "Envoi"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Uptime"
+msgstr "Durée de fonctionnement"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Used"
+msgstr "Utilisé"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Waiting for next sample"
+msgstr "En attente de la prochaine mesure"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "WAN IP"
+msgstr "IP WAN"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "WAN IPv6"
+msgstr "IPv6 WAN"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Wi-Fi"
+msgstr "Wi-Fi"

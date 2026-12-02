@@ -1,0 +1,57 @@
+/* ==========================================================================
+   20. Furina wallpaper and translucent content panels
+   ========================================================================== */
+
+.fm-mobile-wallpaper { display: none; }
+
+@media screen {
+	body, body.fm-login {
+		--fm-wallpaper: url('img/wallpaper-light.webp');
+		background: var(--fm-bg);
+		isolation: isolate;
+	}
+
+	:root[data-darkmode="true"] body {
+		--fm-wallpaper: url('img/wallpaper-dark.webp');
+	}
+
+	body::before {
+		content: '';
+		position: fixed;
+		inset: 0;
+		z-index: -1;
+		pointer-events: none;
+		background: var(--fm-wallpaper) no-repeat right center / cover;
+	}
+
+	@media (max-width: 1023px), (hover: none) and (pointer: coarse) {
+		html, body { overscroll-behavior-y: none; }
+
+		/* Keep the document stationary while long LuCI views scroll inside the shell. */
+		body:has(> .fm-mobile-wallpaper) > .fm-app {
+			position: fixed;
+			inset: 0;
+			min-height: 0;
+			overflow-x: hidden;
+			overflow-y: auto;
+			overscroll-behavior: contain;
+		}
+		body.fm-nav-open > .fm-app { overflow-y: hidden; }
+		.fm-app > .fm-main { flex-shrink: 0; }
+		body:has(> .fm-mobile-wallpaper)::before { content: none; }
+
+		.fm-mobile-wallpaper {
+			display: block;
+			position: fixed;
+			top: 0;
+			left: 0;
+			right: 0;
+			height: 100vh;
+			height: 100lvh;
+			z-index: -1;
+			pointer-events: none;
+			transform: translateZ(0);
+			background: var(--fm-wallpaper) no-repeat 78% center / cover;
+		}
+	}
+}

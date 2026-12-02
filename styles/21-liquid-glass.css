@@ -1,0 +1,64 @@
+/* ==========================================================================
+   21. Liquid glass
+   ========================================================================== */
+
+@media screen {
+	:root {
+		--fm-liquid-card: rgba(235, 241, 252, .40);
+		--fm-liquid-edge: none;
+		--fm-liquid-shadow: none;
+	}
+
+	:root[data-darkmode="true"] {
+		--fm-liquid-card: rgba(8, 14, 27, .25);
+	}
+
+	:is(.fm-card, .fm-login-card, .cbi-section-node:not(:where(.fm-login-card *)),
+	    .cbi-section > .table, .cbi-section > .cbi-section-table, .cbi-tblsection > .table,
+	    #view > .table, #view > .cbi-section > div > .table,
+	    #view > .cbi-section > div:not([class]) > .table, .cbi-section > div:not([class]) > .table,
+	    [data-page="admin-status-overview"] #view .ifacebox,
+	    .fm-sidebar, .fm-fly, .fm-toolbar) {
+		background-color: var(--fm-liquid-card);
+		background-image: none;
+		box-shadow: var(--fm-liquid-edge), var(--fm-liquid-shadow);
+		border-color: var(--fm-border);
+		-webkit-backdrop-filter: none;
+		backdrop-filter: none;
+	}
+
+	/* The toolbar stays over scrolling content, like the search field in the reference. */
+	.fm-toolbar {
+		top: max(6px, env(safe-area-inset-top));
+		margin: 6px 10px;
+		border-radius: 999px;
+		-webkit-backdrop-filter: none;
+		backdrop-filter: none;
+	}
+
+	.fm-sidebar::before { content: none; }
+
+	@media (max-width: 1023px) {
+		body.fm-nav-open .fm-sidebar {
+			background-color: var(--fm-glass-solid);
+		}
+
+	}
+
+	@media (prefers-reduced-transparency: reduce) {
+		body.fm-nav-open .fm-sidebar,
+		:root[data-darkmode="true"] body.fm-nav-open .fm-sidebar {
+			background-color: var(--fm-glass-solid);
+			-webkit-backdrop-filter: none;
+			backdrop-filter: none;
+		}
+
+		:root, :root[data-darkmode="true"] {
+			--fm-liquid-card: var(--fm-card-solid);
+
+			--fm-card: var(--fm-card-solid);
+			--fm-glass: var(--fm-glass-solid);
+			--fm-toolbar: var(--fm-card-solid);
+		}
+	}
+}

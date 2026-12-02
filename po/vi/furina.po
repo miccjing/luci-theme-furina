@@ -1,0 +1,324 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "%d cores"
+msgstr "%d nhân"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "%d min"
+msgstr "%d phút"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "%d on Wi-Fi"
+msgstr "%d qua Wi-Fi"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "%d s average"
+msgstr "Trung bình %d giây"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "%dd %dh"
+msgstr "%d ngày %d giờ"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "%dh %dm"
+msgstr "%d giờ %d phút"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "%ds ago"
+msgstr "%d giây trước"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "%s device"
+msgstr "Thiết bị %s"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "%s left"
+msgstr "còn %s"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "<1 min"
+msgstr "<1 phút"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Appearance"
+msgstr "Giao diện"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Auto"
+msgstr "Tự động"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Cache"
+msgstr "Bộ đệm"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Camera"
+msgstr "Camera"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "click to switch"
+msgstr "nhấn để chuyển"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Collapse sidebar"
+msgstr "Thu gọn thanh bên"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Computer"
+msgstr "Máy tính"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Connected over Wi-Fi"
+msgstr "Kết nối qua Wi-Fi"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Connections"
+msgstr "Kết nối"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "CPU"
+msgstr "CPU"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Dark"
+msgstr "Tối"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Device speeds"
+msgstr "Tốc độ thiết bị"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Device speeds use existing traffic statistics. Only traffic observed by this router is included."
+msgstr "Tốc độ thiết bị sử dụng thống kê lưu lượng hiện có. Chỉ bao gồm lưu lượng được bộ định tuyến này quan sát."
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "DHCP client"
+msgstr "Máy khách DHCP"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "DHCP lease"
+msgstr "Bản thuê DHCP"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Discovered devices"
+msgstr "Thiết bị đã phát hiện"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Download"
+msgstr "Tải xuống"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Expand sidebar"
+msgstr "Mở rộng thanh bên"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Free"
+msgstr "Trống"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Game console"
+msgstr "Máy chơi game"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Gateway"
+msgstr "Cổng mặc định"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Hide detailed status"
+msgstr "Ẩn trạng thái chi tiết"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Interfaces"
+msgstr "Giao tiếp mạng"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Known to this router"
+msgstr "Thiết bị bộ định tuyến đã biết"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "LAN IP"
+msgstr "IP LAN"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Language"
+msgstr "Ngôn ngữ"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Light"
+msgstr "Sáng"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Live Traffic"
+msgstr "Lưu lượng trực tiếp"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Load average"
+msgstr "Tải trung bình"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Log out"
+msgstr "Đăng xuất"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Manage"
+msgstr "Quản lý"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "May include offline devices."
+msgstr "Có thể bao gồm thiết bị ngoại tuyến."
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Memory"
+msgstr "Bộ nhớ"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Menu"
+msgstr "Menu"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Neighbor entry"
+msgstr "Bản ghi láng giềng"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Network devices"
+msgstr "Thiết bị mạng"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "No devices yet"
+msgstr "Chưa có thiết bị"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Now"
+msgstr "Bây giờ"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "of %s max"
+msgstr "trên tối đa %s"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Offline"
+msgstr "Ngoại tuyến"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Online"
+msgstr "Trực tuyến"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Overview"
+msgstr "Tổng quan"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Phone"
+msgstr "Điện thoại"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "PPPoE"
+msgstr "PPPoE"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Printer"
+msgstr "Máy in"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Private"
+msgstr "Riêng tư"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Randomised MAC address"
+msgstr "Địa chỉ MAC ngẫu nhiên"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Resources"
+msgstr "Tài nguyên"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Show detailed status"
+msgstr "Hiện trạng thái chi tiết"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Since %s"
+msgstr "Từ %s"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Smart device"
+msgstr "Thiết bị thông minh"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Speaker"
+msgstr "Loa"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Static address"
+msgstr "Địa chỉ tĩnh"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Storage"
+msgstr "Lưu trữ"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Tablet"
+msgstr "Máy tính bảng"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Temperature"
+msgstr "Nhiệt độ"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Total received"
+msgstr "Tổng đã nhận"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Total sent"
+msgstr "Tổng đã gửi"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Traffic interface"
+msgstr "Giao tiếp mạng cho lưu lượng"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "TV"
+msgstr "TV"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Unavailable"
+msgstr "Không khả dụng"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Unknown device"
+msgstr "Thiết bị không rõ"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Unmanaged"
+msgstr "Không quản lý"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Upload"
+msgstr "Tải lên"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Uptime"
+msgstr "Thời gian hoạt động"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Used"
+msgstr "Đã dùng"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Waiting for next sample"
+msgstr "Đang chờ lần lấy mẫu tiếp theo"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "WAN IP"
+msgstr "IP WAN"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "WAN IPv6"
+msgstr "IPv6 WAN"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Wi-Fi"
+msgstr "Wi-Fi"

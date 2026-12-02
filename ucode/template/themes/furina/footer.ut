@@ -1,0 +1,18 @@
+{#
+ Furina — an Apple-style LuCI theme for everyday users
+ Licensed to the public under the Apache License 2.0.
+-#}
+
+{% const is_login = (duser != null); %}
+
+	{% if (is_login): %}
+			</div>
+		</div>
+	{% elif (!blank_page): %}
+				</div>
+			</main>
+		</div>
+		<script>L.require('menu-furina')</script>
+	{% endif %}
+	</body>
+</html>

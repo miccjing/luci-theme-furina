@@ -1,0 +1,117 @@
+/* ==========================================================================
+   1. Design tokens — Furina / Fontaine palette
+   Light: soft sky-blue paper, white cards, blue + violet accents.
+   Dark:  deep midnight blue with the same blue/violet accents.
+   ========================================================================== */
+
+:root {
+	/* status & data colours (design draft) */
+	--fm-blue: #2f7fe0;
+	--fm-green: #16a97a;
+	--fm-orange: #f0a02a;
+	--fm-red: #e0524d;
+	--fm-purple: #8b6fe0;
+	--fm-teal: #16a97a;
+	--fm-indigo: #6d6fe0;
+	--fm-pink: #e26aa0;
+	--fm-yellow: #f0b42a;
+	--fm-gray: #93a3b8;
+
+	--fm-green-t: rgba(22, 169, 122, .12);
+	--fm-orange-t: rgba(240, 160, 42, .14);
+	--fm-red-t: rgba(224, 82, 77, .11);
+
+	/* primary accent — Furina blue */
+	--fm-accent: #2f7fe0;
+	--fm-accent-strong: #2569c4;
+	--fm-accent-t: rgba(47, 127, 224, .10);
+	--fm-focus: rgba(47, 127, 224, .26);
+	--fm-on-accent: #ffffff;
+
+	/* surfaces — #eaf1fb paper, white panels */
+	--fm-bg: #eaf1fb;
+	--fm-card: rgba(255, 255, 255, .48);
+	--fm-card-solid: #ffffff;
+	--fm-card-2: rgba(27, 42, 63, .025);
+	--fm-card-edge: rgba(31, 72, 140, .07);
+	--fm-field: rgba(255, 255, 255, .82);
+	--fm-fill: rgba(27, 42, 63, .055);
+	--fm-fill-2: rgba(27, 42, 63, .03);
+	--fm-hover: rgba(47, 127, 224, .06);
+
+	--fm-text: #1b2a3f;
+	--fm-text-2: #55677d;
+	--fm-text-3: #93a3b8;
+
+	--fm-sep: rgba(31, 72, 140, .08);
+	--fm-border: rgba(31, 72, 140, .09);
+	--fm-border-strong: rgba(31, 72, 140, .17);
+
+	--fm-toolbar: rgba(255, 255, 255, .78);
+	--fm-popover: rgba(255, 255, 255, .94);
+
+	--fm-shadow: 0 8px 26px rgba(31, 72, 140, .07), 0 2px 6px rgba(31, 72, 140, .04), 0 0 0 1px var(--fm-card-edge);
+	--fm-shadow-pop: 0 22px 50px -14px rgba(31, 72, 140, .28), 0 0 0 1px var(--fm-card-edge);
+
+	--fm-radius: 16px;
+	--fm-radius-md: 12px;
+	--fm-radius-sm: 10px;
+
+	--fm-font: "Inter", "Segoe UI", "PingFang SC", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, "Hiragino Sans GB", "Noto Sans CJK SC", Roboto, sans-serif;
+	--fm-mono: ui-monospace, "SF Mono", SFMono-Regular, "JetBrains Mono", Menlo, Consolas, "Liberation Mono", monospace;
+	--fm-ease: cubic-bezier(.25, .1, .25, 1);
+
+	--fm-content-max: 1240px;
+	--fm-content-wide: 1240px;
+
+	color-scheme: light;
+}
+
+:root[data-darkmode="true"] {
+	--fm-blue: #6aa8f0;
+	--fm-green: #34d399;
+	--fm-orange: #f7b955;
+	--fm-red: #f87171;
+	--fm-purple: #a78bfa;
+	--fm-teal: #2dd4bf;
+	--fm-indigo: #9b9dff;
+	--fm-pink: #f472b6;
+	--fm-yellow: #facc15;
+	--fm-gray: #93a3b8;
+
+	--fm-green-t: rgba(52, 211, 153, .14);
+	--fm-orange-t: rgba(247, 185, 85, .15);
+	--fm-red-t: rgba(248, 113, 113, .15);
+
+	--fm-accent: #7ab4f5;
+	--fm-accent-strong: #a4cbf8;
+	--fm-accent-t: rgba(122, 180, 245, .16);
+	--fm-focus: rgba(122, 180, 245, .32);
+	--fm-on-accent: #0d1626;
+
+	--fm-bg: #0d1626;
+	--fm-card: rgba(16, 26, 44, .33);
+	--fm-card-solid: #161f30;
+	--fm-card-2: rgba(255, 255, 255, .04);
+	--fm-card-edge: rgba(122, 180, 245, .10);
+	--fm-field: rgba(255, 255, 255, .05);
+	--fm-fill: rgba(255, 255, 255, .08);
+	--fm-fill-2: rgba(255, 255, 255, .05);
+	--fm-hover: rgba(122, 180, 245, .07);
+
+	--fm-text: #e8f0fb;
+	--fm-text-2: rgba(232, 240, 251, .62);
+	--fm-text-3: rgba(232, 240, 251, .34);
+
+	--fm-sep: rgba(255, 255, 255, .07);
+	--fm-border: rgba(255, 255, 255, .085);
+	--fm-border-strong: rgba(255, 255, 255, .16);
+
+	--fm-toolbar: rgba(13, 22, 38, .88);
+	--fm-popover: rgba(22, 31, 48, .94);
+
+	--fm-shadow: 0 0 0 1px var(--fm-card-edge), 0 12px 34px -18px rgba(0, 0, 0, .7);
+	--fm-shadow-pop: 0 24px 56px -14px rgba(0, 0, 0, .76), 0 0 0 1px var(--fm-card-edge);
+
+	color-scheme: dark;
+}

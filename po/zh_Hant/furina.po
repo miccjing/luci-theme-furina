@@ -1,0 +1,324 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh_Hant\n"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "%d cores"
+msgstr "%d 核心"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "%d min"
+msgstr "%d 分鐘"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "%d on Wi-Fi"
+msgstr "Wi‑Fi 連線 %d 台"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "%d s average"
+msgstr "近 %d 秒平均"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "%dd %dh"
+msgstr "%d 天 %d 小時"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "%dh %dm"
+msgstr "%d 小時 %d 分"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "%ds ago"
+msgstr "%d 秒前"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "%s device"
+msgstr "%s 裝置"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "%s left"
+msgstr "剩餘 %s"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "<1 min"
+msgstr "<1 分鐘"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Appearance"
+msgstr "外觀"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Auto"
+msgstr "自動"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Cache"
+msgstr "快取"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Camera"
+msgstr "攝影機"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "click to switch"
+msgstr "點選切換"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Collapse sidebar"
+msgstr "收合側邊欄"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Computer"
+msgstr "電腦"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Connected over Wi-Fi"
+msgstr "透過 Wi‑Fi 連線"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Connections"
+msgstr "作用中連線"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "CPU"
+msgstr "CPU"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Dark"
+msgstr "深色"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Device speeds"
+msgstr "裝置網速"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Device speeds use existing traffic statistics. Only traffic observed by this router is included."
+msgstr "裝置網速讀取既有流量統計，僅包含本機觀測到的流量。"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "DHCP client"
+msgstr "DHCP 用戶端"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "DHCP lease"
+msgstr "DHCP 租約"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Discovered devices"
+msgstr "已發現裝置"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Download"
+msgstr "下載"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Expand sidebar"
+msgstr "展開側邊欄"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Free"
+msgstr "可用"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Game console"
+msgstr "遊戲主機"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Gateway"
+msgstr "閘道"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Hide detailed status"
+msgstr "收合詳細狀態"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Interfaces"
+msgstr "網路介面"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Known to this router"
+msgstr "本機已知裝置"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "LAN IP"
+msgstr "區域網路 IP"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Language"
+msgstr "語言"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Light"
+msgstr "淺色"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Live Traffic"
+msgstr "即時流量"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Load average"
+msgstr "平均負載"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Log out"
+msgstr "登出"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Manage"
+msgstr "管理"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "May include offline devices."
+msgstr "可能包含離線裝置。"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Memory"
+msgstr "記憶體"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Menu"
+msgstr "選單"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Neighbor entry"
+msgstr "鄰居記錄"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Network devices"
+msgstr "網路裝置"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "No devices yet"
+msgstr "目前沒有裝置"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Now"
+msgstr "現在"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "of %s max"
+msgstr "上限 %s"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Offline"
+msgstr "未連上網路"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Online"
+msgstr "已連上網路"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Overview"
+msgstr "概覽"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Phone"
+msgstr "手機"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "PPPoE"
+msgstr "PPPoE 撥號"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Printer"
+msgstr "印表機"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Private"
+msgstr "私人位址"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Randomised MAC address"
+msgstr "裝置使用隨機 MAC 位址，無法透過 MAC 辨識品牌"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Resources"
+msgstr "系統資源"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Show detailed status"
+msgstr "顯示詳細狀態"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Since %s"
+msgstr "自 %s 起"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Smart device"
+msgstr "智慧裝置"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Speaker"
+msgstr "喇叭"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Static address"
+msgstr "靜態位址"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Storage"
+msgstr "儲存空間"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Tablet"
+msgstr "平板"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Temperature"
+msgstr "溫度"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Total received"
+msgstr "累計接收"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Total sent"
+msgstr "累計傳送"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Traffic interface"
+msgstr "流量統計介面"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "TV"
+msgstr "電視"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Unavailable"
+msgstr "無法讀取"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Unknown device"
+msgstr "未知裝置"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Unmanaged"
+msgstr "未管理"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Upload"
+msgstr "上傳"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Uptime"
+msgstr "運作時間"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Used"
+msgstr "已用"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Waiting for next sample"
+msgstr "等待下一次取樣"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "WAN IP"
+msgstr "外部 IP"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "WAN IPv6"
+msgstr "外部 IPv6"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Wi-Fi"
+msgstr "無線 Wi‑Fi"

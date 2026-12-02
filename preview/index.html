@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+	<meta name="theme-color" content="#f2f2f7">
+	<meta name="description" content="Explore the Furina LuCI theme for OpenWrt: live mock traffic, connected devices, Wi-Fi and system settings.">
+	<title>OpenWrt · 概览 — Furina 预览</title>
+	<script src="lang.js" data-i18n="../htdocs/luci-static/furina/i18n/"></script>
+	<link rel="stylesheet" href="../htdocs/luci-static/furina/cascade.css">
+	<link rel="stylesheet" href="demo.css">
+	<link rel="icon" href="../htdocs/luci-static/furina/img/overview-avatar.webp" type="image/webp">
+	<script src="../htdocs/luci-static/furina/js/theme.js"></script>
+	<script src="mock.js"></script>
+</head>
+<body class="lang_zh_Hans" data-page="admin-status-overview">
+	<a class="demo-skip" href="#maincontent">Skip to content / 跳到内容</a>
+	<div class="fm-app">
+		<aside class="fm-sidebar" id="fm-sidebar">
+				<button type="button" class="fm-collapse" id="fm-collapse" aria-label="Collapse sidebar"></button>
+			<a class="fm-brand" href="index.html">
+				<img class="fm-brand-logo" src="../htdocs/luci-static/furina/img/overview-avatar.webp" alt="">
+				<span class="fm-brand-text">
+					<strong>OpenWrt</strong>
+					<small>Xiaomi Redmi Router AX6000</small>
+				</span>
+			</a>
+			<nav class="fm-nav" id="topmenu" style="display:none"></nav>
+			<div class="fm-sidebar-foot" id="fm-sidebar-foot"></div>
+		</aside>
+		<div class="fm-scrim" id="fm-scrim"></div>
+
+		<main class="fm-main">
+			<header class="fm-toolbar">
+				<button type="button" class="fm-burger" id="fm-burger" aria-label="Menu"><span></span></button>
+				<div class="fm-title" id="fm-title"></div>
+				<div class="fm-appearance" id="fm-appearance"></div>
+					<div id="indicators" class="fm-indicators">
+					<span data-indicator="poll-status" data-clickable="true" data-style="active">自动刷新</span>
+				</div>
+			</header>
+
+			<div id="maincontent" class="fm-content" tabindex="-1">
+				<div id="demo-banner" class="demo-banner"></div>
+				<noscript><div class="alert-message warning">请启用 JavaScript 以体验 Furina 演示。 Enable JavaScript to explore this demo.</div></noscript>
+				<div id="tabmenu" style="display:none"></div>
+
+				<div id="view" aria-busy="true"><p>正在加载演示 / Loading demo…</p></div>
+			</div>
+
+		</main>
+	</div>
+
+	<div id="demo-toast" class="demo-toast" role="status" aria-live="polite"></div>
+	<script src="demo.js"></script>
+</body>
+</html>

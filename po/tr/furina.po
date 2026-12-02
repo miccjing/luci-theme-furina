@@ -1,0 +1,324 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: tr\n"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "%d cores"
+msgstr "%d çekirdek"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "%d min"
+msgstr "%d dk"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "%d on Wi-Fi"
+msgstr "Wi-Fi'de %d"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "%d s average"
+msgstr "%d sn ortalaması"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "%dd %dh"
+msgstr "%d g %d sa"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "%dh %dm"
+msgstr "%d sa %d dk"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "%ds ago"
+msgstr "%d sn önce"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "%s device"
+msgstr "%s cihazı"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "%s left"
+msgstr "%s kaldı"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "<1 min"
+msgstr "<1 dk"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Appearance"
+msgstr "Görünüm"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Auto"
+msgstr "Otomatik"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Cache"
+msgstr "Önbellek"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Camera"
+msgstr "Kamera"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "click to switch"
+msgstr "değiştirmek için tıklayın"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Collapse sidebar"
+msgstr "Kenar çubuğunu daralt"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Computer"
+msgstr "Bilgisayar"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Connected over Wi-Fi"
+msgstr "Wi-Fi ile bağlı"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Connections"
+msgstr "Bağlantılar"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "CPU"
+msgstr "CPU"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Dark"
+msgstr "Koyu"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Device speeds"
+msgstr "Cihaz hızları"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Device speeds use existing traffic statistics. Only traffic observed by this router is included."
+msgstr "Cihaz hızları mevcut trafik istatistiklerini kullanır. Yalnızca bu yönlendiricinin gözlemlediği trafik dahil edilir."
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "DHCP client"
+msgstr "DHCP istemcisi"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "DHCP lease"
+msgstr "DHCP kirası"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Discovered devices"
+msgstr "Algılanan cihazlar"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Download"
+msgstr "İndirme"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Expand sidebar"
+msgstr "Kenar çubuğunu genişlet"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Free"
+msgstr "Boş"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Game console"
+msgstr "Oyun konsolu"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Gateway"
+msgstr "Ağ geçidi"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Hide detailed status"
+msgstr "Ayrıntılı durumu gizle"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Interfaces"
+msgstr "Arayüzler"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Known to this router"
+msgstr "Bu yönlendiricinin bildikleri"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "LAN IP"
+msgstr "LAN IP"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Language"
+msgstr "Dil"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Light"
+msgstr "Açık"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Live Traffic"
+msgstr "Canlı trafik"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Load average"
+msgstr "Ortalama yük"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Log out"
+msgstr "Oturumu kapat"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Manage"
+msgstr "Yönet"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "May include offline devices."
+msgstr "Çevrimdışı cihazlar içerebilir."
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Memory"
+msgstr "Bellek"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Menu"
+msgstr "Menü"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Neighbor entry"
+msgstr "Komşu kaydı"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Network devices"
+msgstr "Ağ aygıtları"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "No devices yet"
+msgstr "Henüz cihaz yok"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Now"
+msgstr "Şimdi"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "of %s max"
+msgstr "en fazla %s"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Offline"
+msgstr "Çevrimdışı"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Online"
+msgstr "Çevrimiçi"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Overview"
+msgstr "Genel bakış"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Phone"
+msgstr "Telefon"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "PPPoE"
+msgstr "PPPoE"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Printer"
+msgstr "Yazıcı"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Private"
+msgstr "Özel"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Randomised MAC address"
+msgstr "Rastgele MAC adresi"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Resources"
+msgstr "Kaynaklar"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Show detailed status"
+msgstr "Ayrıntılı durumu göster"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Since %s"
+msgstr "%s tarihinden beri"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Smart device"
+msgstr "Akıllı cihaz"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Speaker"
+msgstr "Hoparlör"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Static address"
+msgstr "Statik adres"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Storage"
+msgstr "Depolama"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Tablet"
+msgstr "Tablet"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Temperature"
+msgstr "Sıcaklık"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Total received"
+msgstr "Toplam alınan"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Total sent"
+msgstr "Toplam gönderilen"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Traffic interface"
+msgstr "Trafik arayüzü"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "TV"
+msgstr "TV"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Unavailable"
+msgstr "Kullanılamıyor"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Unknown device"
+msgstr "Bilinmeyen cihaz"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Unmanaged"
+msgstr "Yönetilmiyor"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Upload"
+msgstr "Yükleme"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Uptime"
+msgstr "Çalışma süresi"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Used"
+msgstr "Kullanılan"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Waiting for next sample"
+msgstr "Sonraki ölçüm bekleniyor"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "WAN IP"
+msgstr "WAN IP"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "WAN IPv6"
+msgstr "WAN IPv6"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Wi-Fi"
+msgstr "Wi-Fi"

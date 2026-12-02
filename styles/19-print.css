@@ -1,0 +1,9 @@
+/* ==========================================================================
+   19. Print
+   ========================================================================== */
+
+@media print {
+	.fm-sidebar, .fm-toolbar, .fm-scrim, .cbi-page-actions { display: none !important; }
+	.fm-main { margin: 0; }
+	body { background: #fff; }
+}

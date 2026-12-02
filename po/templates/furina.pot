@@ -1,0 +1,323 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "%d cores"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "%d min"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "%d on Wi-Fi"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "%d s average"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "%dd %dh"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "%dh %dm"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "%ds ago"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "%s device"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "%s left"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "<1 min"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Appearance"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Auto"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Cache"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Camera"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "click to switch"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Collapse sidebar"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Computer"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Connected over Wi-Fi"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Connections"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "CPU"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Dark"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Device speeds"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Device speeds use existing traffic statistics. Only traffic observed by this router is included."
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "DHCP client"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "DHCP lease"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Discovered devices"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Download"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Expand sidebar"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Free"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Game console"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Gateway"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Hide detailed status"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Interfaces"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Known to this router"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "LAN IP"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Language"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Light"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Live Traffic"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Load average"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Log out"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Manage"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "May include offline devices."
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Memory"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Menu"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Neighbor entry"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Network devices"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "No devices yet"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Now"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "of %s max"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Offline"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Online"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Overview"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Phone"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "PPPoE"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Printer"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Private"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Randomised MAC address"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Resources"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Show detailed status"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Since %s"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Smart device"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Speaker"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Static address"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Storage"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Tablet"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Temperature"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Total received"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Total sent"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Traffic interface"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "TV"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Unavailable"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Unknown device"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Unmanaged"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Upload"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Uptime"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Used"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Waiting for next sample"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "WAN IP"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "WAN IPv6"
+msgstr ""
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Wi-Fi"
+msgstr ""

@@ -1,0 +1,484 @@
+/* ==========================================================================
+   15. Dashboard
+   ========================================================================== */
+
+.fm-dash {
+	display: grid;
+	grid-template-columns: repeat(12, minmax(0, 1fr));
+	gap: 16px;
+	margin: 6px 0 18px;
+	font-variant-numeric: tabular-nums;
+}
+.fm-dash .span-12 { grid-column: span 12; }
+.fm-dash .span-8 { grid-column: span 8; }
+.fm-dash .span-6 { grid-column: span 6; }
+.fm-dash .span-4 { grid-column: span 4; }
+.fm-dash .span-3 { grid-column: span 3; }
+
+/* row order: hero → (Load + Uptime) → (Traffic + Resources) → devices */
+.fm-dash .fm-hero       { order: 0; }
+.fm-dash .fm-statuscard { order: 1; }
+.fm-dash .fm-uptime     { order: 2; }
+.fm-dash .fm-traffic    { order: 3; }
+.fm-dash .fm-resources  { order: 4; }
+.fm-dash .fm-devices    { order: 5; }
+
+.fm-card {
+	position: relative;
+	min-width: 0;
+	padding: 18px 20px;
+	border-radius: var(--fm-radius);
+	background: var(--fm-card);
+	box-shadow: var(--fm-shadow);
+	animation: fm-rise .4s var(--fm-ease);
+}
+@keyframes fm-rise { from { transform: translateY(6px); } to { transform: none; } }
+
+.fm-card-head {
+	display: flex;
+	align-items: baseline;
+	justify-content: space-between;
+	gap: 12px;
+	margin: 0 0 14px;
+}
+.fm-card-head h3 {
+	margin: 0;
+	font-size: 15px;
+	font-weight: 600;
+}
+.fm-card-head h3 .fm-count {
+	margin-left: 6px;
+	color: var(--fm-text-2);
+	font-weight: 500;
+}
+.fm-card-note { color: var(--fm-text-2); font-size: 12.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+/* traffic source picker in the card head: a C.listbox, like the language switch */
+.fm-card-head .fm-traffic-select {
+	flex: 0 1 auto;
+	align-self: center;
+	min-width: 0;
+	max-width: 60%;
+}
+.fm-card-link { font-size: 13px; font-weight: 500; white-space: nowrap; }
+.fm-device-rate-note { margin: -4px 0 12px; color: var(--fm-text-2); font-size: 12px; }
+.fm-device-rates { display: flex; flex-wrap: wrap; gap: 2px 12px; margin-top: 4px; color: var(--fm-text-2); }
+.fm-device-rate { font-family: var(--fm-mono); font-size: 11px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+/* hero */
+.fm-hero {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 16px 28px;
+	padding: 20px 22px;
+}
+.fm-hero-id { display: flex; align-items: center; gap: 14px; min-width: 0; }
+.fm-hero-icon {
+	width: 54px;
+	height: 54px;
+	flex: none;
+	padding: 2px;
+	border-radius: 50%;
+	background: linear-gradient(135deg, #6cbcfb, #8b6fe0 62%, #bce8ff);
+}
+.fm-hero-icon img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 50%; }
+.fm-hero-text { min-width: 0; }
+.fm-hero-title { margin: 0; font-size: clamp(22px, 2vw, 29px); font-weight: 700; letter-spacing: -.01em; overflow-wrap: anywhere; }
+.fm-hero-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 26px; }
+.fm-meta { display: flex; flex-direction: column; line-height: 1.3; }
+.fm-meta-label { color: var(--fm-text-2); font-size: 11.5px; }
+.fm-meta-val { font-size: 14px; font-weight: 600; }
+.fm-meta-val.fm-ip6 { display: block; max-width: 22ch; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+.fm-pill {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	height: 26px;
+	padding: 0 11px;
+	border-radius: 13px;
+	background: var(--fm-fill);
+	color: var(--fm-text-2);
+	font-size: 12.5px;
+	font-weight: 600;
+	white-space: nowrap;
+}
+.fm-pill::before {
+	content: "";
+	width: 7px;
+	height: 7px;
+	border-radius: 50%;
+	background: currentColor;
+}
+.fm-pill.ok { background: var(--fm-green-t); color: var(--fm-green); }
+.fm-pill.ok::before { box-shadow: 0 0 0 0 currentColor; animation: fm-pulse 2s infinite; }
+.fm-pill.bad { background: var(--fm-red-t); color: var(--fm-red); }
+.fm-pill.off { background: var(--fm-fill); color: var(--fm-text-2); }
+.fm-pill.sm { height: 22px; padding: 0 9px; font-size: 11.5px; }
+@keyframes fm-pulse {
+	0% { box-shadow: 0 0 0 0 rgba(52, 199, 89, .55); }
+	70% { box-shadow: 0 0 0 6px rgba(52, 199, 89, 0); }
+	100% { box-shadow: 0 0 0 0 rgba(52, 199, 89, 0); }
+}
+
+/* traffic — split download/upload rows (draft style) */
+.fm-flow-titlebar {
+	display: inline-block;
+	width: 4px;
+	height: 16px;
+	margin-right: 8px;
+	border-radius: 2px;
+	background: var(--fm-accent);
+	vertical-align: -2px;
+}
+.fm-flow-row {
+	display: flex;
+	align-items: center;
+	gap: 14px;
+	padding: 12px 0;
+}
+.fm-flow-row + .fm-flow-row { border-top: 1px solid var(--fm-sep); }
+.fm-flow-ico {
+	--c: var(--fm-blue);
+	flex: none;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 44px;
+	height: 44px;
+	border-radius: 13px;
+	color: var(--c);
+	background: color-mix(in srgb, var(--c) 13%, transparent);
+}
+.fm-flow-ico svg { width: 22px; height: 22px; }
+.fm-flow-info { flex: 0 0 132px; display: flex; flex-direction: column; gap: 2px; }
+.fm-flow-label {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	color: var(--fm-text-2);
+	font-size: 12.5px;
+	font-weight: 500;
+}
+.fm-flow-label i { width: 8px; height: 8px; border-radius: 50%; background: var(--c); }
+.fm-flow-val { font-size: 25px; font-weight: 700; letter-spacing: -.02em; line-height: 1.15; }
+.fm-flow-val small { margin-left: 3px; color: var(--fm-text-2); font-size: 13px; font-weight: 600; letter-spacing: 0; }
+.fm-flow-spark { position: relative; flex: 1; height: 54px; min-width: 0; }
+.fm-flow-totals {
+	display: flex;
+	justify-content: space-between;
+	gap: 12px;
+	padding: 12px 0 10px;
+	border-top: 1px solid var(--fm-sep);
+	color: var(--fm-text-2);
+	font-size: 12.5px;
+}
+.fm-flow-totals b { color: var(--fm-text); font-weight: 600; }
+/* network interface status, merged as a collapsible sub-section (same as 详细状态) */
+.fm-flow-ifaces { margin-top: 12px; }
+.fm-flow-ifaces .fm-list { margin: 0; }
+@media (max-width: 520px) {
+	.fm-flow-info { flex-basis: 110px; }
+	.fm-flow-spark { flex-basis: 42%; }
+}
+.fm-area-svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.fm-grid-line { stroke: var(--fm-sep); stroke-width: 1; shape-rendering: crispEdges; }
+.fm-grid-line.base { stroke: var(--fm-border); }
+.fm-axis { fill: var(--fm-text-3); font-size: 10.5px; font-family: var(--fm-font); }
+.fm-line { fill: none; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.fm-dot { stroke: var(--fm-card); stroke-width: 2; }
+.fm-cross { stroke: var(--fm-text-3); stroke-width: 1; stroke-dasharray: 3 3; }
+.fm-chart-foot { display: flex; justify-content: space-between; margin-top: 6px; color: var(--fm-text-3); font-size: 11px; }
+
+.fm-tip {
+	position: absolute;
+	z-index: 5;
+	top: 8px;
+	min-width: 140px;
+	padding: 8px 10px;
+	border-radius: 10px;
+	background: var(--fm-popover);
+	box-shadow: var(--fm-shadow-pop);
+	font-size: 12px;
+	line-height: 1.6;
+	pointer-events: none;
+	opacity: 0;
+	transition: opacity .12s;
+}
+@supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
+	.fm-tip { -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px); }
+}
+.fm-tip.show { opacity: 1; }
+.fm-tip-time { color: var(--fm-text-2); font-size: 11px; }
+.fm-tip-row { display: flex; align-items: center; gap: 6px; }
+.fm-tip-row i { width: 8px; height: 8px; border-radius: 50%; background: var(--c); }
+.fm-tip-row b { margin-left: auto; padding-left: 12px; font-weight: 600; }
+
+/* resources */
+.fm-rings { display: flex; justify-content: space-around; gap: 8px; margin: 2px 0 16px; }
+.fm-ring { position: relative; flex: 1 1 0; display: flex; flex-direction: column; align-items: center; min-width: 0; }
+.fm-ring svg { width: 88px; height: 88px; transform: rotate(-90deg); }
+.fm-ring-track { fill: none; stroke: var(--fm-fill); stroke-width: 10; }
+.fm-ring-bar {
+	fill: none;
+	stroke-width: 10;
+	stroke-linecap: round;
+	transition: stroke-dashoffset .8s var(--fm-ease), stroke .3s;
+}
+.fm-ring-center {
+	position: absolute;
+	top: 0;
+	left: 0;
+	right: 0;
+	height: 88px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+.fm-ring-center b { font-size: 19px; font-weight: 700; letter-spacing: -.02em; }
+.fm-ring-center b small { font-size: 11px; font-weight: 600; color: var(--fm-text-2); margin-left: 1px; }
+.fm-ring-label { margin-top: 6px; font-size: 12.5px; font-weight: 600; }
+.fm-ring-sub { max-width: 100%; color: var(--fm-text-2); font-size: 11px; text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+.fm-membar-wrap { margin: 0 0 12px; }
+.fm-membar-title { display: flex; justify-content: space-between; margin-bottom: 6px; font-size: 12.5px; font-weight: 600; }
+.fm-membar-title span { color: var(--fm-text-2); font-weight: 500; }
+.fm-membar {
+	display: flex;
+	gap: 2px;
+	height: 10px;
+	border-radius: 5px;
+	overflow: hidden;
+	background: var(--fm-fill);
+}
+.fm-membar > i { display: block; height: 100%; background: var(--c); transition: flex-basis .8s var(--fm-ease); }
+.fm-legend { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 8px; color: var(--fm-text-2); font-size: 11.5px; }
+.fm-legend span { display: inline-flex; align-items: center; gap: 5px; }
+.fm-legend i { width: 8px; height: 8px; border-radius: 2px; background: var(--c); }
+
+/* collapsible detailed status — matches the design draft's resource card */
+.fm-kv-toggle { margin-top: 2px; }
+.fm-kv-toggle > summary {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 10px;
+	padding: 9px 0 8px;
+	border-top: .5px solid var(--fm-sep);
+	color: var(--fm-text-2);
+	font-size: 12.5px;
+	font-weight: 600;
+	cursor: pointer;
+	list-style: none;
+	-webkit-user-select: none;
+	user-select: none;
+}
+.fm-kv-toggle > summary::-webkit-details-marker { display: none; }
+.fm-kv-toggle > summary:hover { color: var(--fm-accent); }
+.fm-kv-caret { display: inline-flex; transition: transform .2s var(--fm-ease); }
+.fm-kv-caret svg { width: 15px; height: 15px; }
+.fm-kv-toggle[open] .fm-kv-caret { transform: rotate(180deg); }
+.fm-kv { margin: 0; padding: 0; list-style: none; }
+.fm-kv li {
+	display: flex;
+	justify-content: space-between;
+	gap: 12px;
+	padding: 8px 0;
+	border-top: .5px solid var(--fm-sep);
+	font-size: 13px;
+}
+.fm-kv li span:first-child { color: var(--fm-text-2); }
+.fm-kv li span:last-child { font-weight: 500; text-align: right; }
+
+/* stat tiles */
+.fm-tile { display: flex; flex-direction: column; gap: 10px; padding: 16px 18px; }
+.fm-tile-head { display: flex; align-items: center; gap: 8px; color: var(--fm-text-2); font-size: 13px; font-weight: 500; }
+.fm-ico {
+	--c: var(--fm-gray);
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	flex: none;
+	width: 32px;
+	height: 32px;
+	border-radius: 10px;
+	color: var(--c);
+	background: var(--fm-fill);
+	background: color-mix(in srgb, var(--c) 13%, transparent);
+}
+.fm-ico svg { width: 17px; height: 17px; }
+.fm-tile-head .fm-ico { width: 30px; height: 30px; }
+.fm-tile-val { font-size: 28px; font-weight: 700; letter-spacing: -.02em; line-height: 1.1; }
+.fm-tile-val small { margin-left: 3px; color: var(--fm-text-2); font-size: 13px; font-weight: 600; letter-spacing: 0; }
+.fm-tile-sub { color: var(--fm-text-2); font-size: 12px; min-height: 18px; }
+.fm-tile-row { display: flex; align-items: flex-end; justify-content: space-between; gap: 10px; }
+.fm-spark { flex: 1; max-width: 120px; height: 34px; }
+.fm-spark svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.fm-mini-bar { height: 5px; border-radius: 3px; background: var(--fm-fill); overflow: hidden; }
+.fm-mini-bar > i { display: block; height: 100%; width: 0; border-radius: 3px; background: var(--c, var(--fm-teal)); transition: width .8s var(--fm-ease); }
+
+/* lists */
+.fm-list { margin: 0 -8px; padding: 0; list-style: none; }
+.fm-list > li {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	padding: 9px 8px;
+	border-radius: 10px;
+}
+.fm-list > li + li { box-shadow: 0 -.5px 0 var(--fm-sep); }
+.fm-list > li:hover { background: var(--fm-hover); box-shadow: none; }
+.fm-list > li:hover + li { box-shadow: none; }
+.fm-list-main { flex: 1; min-width: 0; display: flex; flex-direction: column; line-height: 1.35; }
+.fm-list-title { font-size: 13.5px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.fm-list-sub { color: var(--fm-text-2); font-size: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.fm-list-aside { flex: none; display: flex; flex-direction: column; align-items: flex-end; gap: 2px; text-align: right; color: var(--fm-text-2); font-size: 12px; }
+.fm-mono { font-family: var(--fm-mono); font-size: 12px; letter-spacing: -.01em; }
+.fm-empty { padding: 26px 0 18px; text-align: center; color: var(--fm-text-2); font-size: 13px; }
+
+.fm-avatar {
+	--c: var(--fm-blue);
+	flex: none;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 34px;
+	height: 34px;
+	border-radius: 50%;
+	background: var(--c);
+	color: #fff;
+	font-size: 14px;
+	font-weight: 600;
+	text-transform: uppercase;
+}
+.fm-avatar svg { width: 18px; height: 18px; }
+
+/* brand avatars */
+.fm-avatar.fm-avatar-brand { color: var(--f, #fff); }
+.fm-avatar.fm-avatar-brand.inv { background-color: var(--fm-text); color: var(--fm-card); }
+.fm-avatar .fm-logo { width: 17px; height: 17px; fill: currentColor; }
+.fm-avatar b { font-size: 15px; font-weight: 700; line-height: 1; text-transform: none; }
+.fm-avatar.fm-type {
+	background: var(--fm-fill);
+	background-image: none;
+	color: var(--fm-text-2);
+}
+/* the same avatar, smaller, beside hostnames in LuCI's lease tables */
+.fm-host { display: inline-flex; align-items: center; gap: 10px; max-width: 100%; vertical-align: middle; }
+.fm-host-name { min-width: 0; overflow-wrap: anywhere; }
+.fm-host > .fm-avatar { width: 26px; height: 26px; font-size: 12px; }
+.fm-host > .fm-avatar svg { width: 15px; height: 15px; }
+.fm-host > .fm-avatar .fm-logo { width: 14px; height: 14px; }
+.fm-host > .fm-avatar b { font-size: 12px; }
+.fm-kind { color: var(--fm-text-2); }
+.fm-kind::after { content: " · "; }
+.fm-tag {
+	display: inline-block;
+	margin-right: 6px;
+	padding: 0 6px;
+	border-radius: 5px;
+	background: var(--fm-fill);
+	color: var(--fm-text-2);
+	font-size: 10.5px;
+	font-weight: 600;
+	line-height: 17px;
+	vertical-align: 1px;
+	cursor: help;
+}
+
+.fm-tag-wifi { background: var(--fm-fill); background: color-mix(in srgb, var(--fm-blue) 13%, transparent); color: var(--fm-blue); cursor: default; white-space: nowrap; }
+.fm-tag-wifi svg { width: 11px; height: 11px; margin-right: 3px; vertical-align: -1px; }
+
+
+/* details toggle below dashboard */
+.fm-details-bar { display: flex; justify-content: center; margin: 2px 0 18px; }
+.fm-details-btn {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	height: 32px;
+	padding: 0 14px;
+	border: 0;
+	border-radius: 16px;
+	background: var(--fm-fill);
+	color: var(--fm-text);
+	font: inherit;
+	font-size: 13px;
+	font-weight: 500;
+	cursor: pointer;
+}
+.fm-details-btn:hover { filter: brightness(.97); }
+.fm-details-btn svg { width: 14px; height: 14px; transition: transform .2s var(--fm-ease); }
+.fm-show-details .fm-details-btn svg { transform: rotate(180deg); }
+body.fm-has-dash:not(.fm-show-details) #view,
+body.fm-has-dash:not(.fm-show-details) #maincontent > .includes { display: none; }
+/* newer LuCI renders the page <h2> outside #view; the hero card replaces it */
+body.fm-has-dash #maincontent > h2 { display: none; }
+
+
+/* ==========================================================================
+   15b. Reorganized cards: combined status (load + uptime), interface rows,
+        and the merged device overview (stats + single-row device list).
+   ========================================================================== */
+
+/* small status chip in card head (no leading dot, softer than fm-pill) */
+.fm-chip {
+	display: inline-flex;
+	align-items: center;
+	flex: none;
+	height: 24px;
+	padding: 0 11px;
+	border-radius: 12px;
+	font-size: 12px;
+	font-weight: 600;
+	white-space: nowrap;
+	background: var(--fm-fill);
+	color: var(--fm-text-2);
+}
+.fm-chip.ok { background: var(--fm-green-t); color: var(--fm-green); }
+.fm-chip.off { background: var(--fm-fill); color: var(--fm-text-2); }
+.fm-chip.blue { background: var(--fm-accent-t); color: var(--fm-accent); }
+
+/* combined status card: system load + uptime, two halves side by side */
+.fm-stat-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 22px; }
+/* standalone load / uptime cards (split from the old combined status card) */
+.fm-card.fm-statuscard,
+.fm-card.fm-uptime { display: flex; }
+.fm-card.fm-statuscard > .fm-stat-cell,
+.fm-card.fm-uptime > .fm-stat-cell { flex: 1; justify-content: center; gap: 14px; }
+/* unify the 5 card titles to the same font as .fm-card-head h3 (15px / 600) */
+.fm-card.fm-statuscard > .fm-stat-cell > .fm-tile-head,
+.fm-card.fm-uptime > .fm-stat-cell > .fm-tile-head { color: var(--fm-text); font-size: 15px; font-weight: 600; }
+.fm-stat-cell .fm-tile-val { font-size: 32px; }
+/* load chart spans the full width of its card, drawn from the left edge */
+.fm-card.fm-statuscard .fm-spark { max-width: none; flex: 1; height: 40px; }
+.fm-card.fm-statuscard .fm-tile-row { align-items: flex-end; }
+
+.fm-stat-cell { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.fm-stat-cell + .fm-stat-cell { padding-left: 22px; border-left: 1px solid var(--fm-sep); }
+.fm-stat-cell .fm-ico { width: 30px; height: 30px; }
+
+/* interface status rows — aligned with the classic interface list */
+.fm-ifrows .fm-ico { border-radius: 50%; }
+
+/* merged device overview: two stat cells on top, device list below in one row */
+.fm-dev-stats {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 10px 22px;
+	padding: 2px 0 16px;
+	margin-bottom: 4px;
+	border-bottom: 1px solid var(--fm-sep);
+}
+.fm-devices-row { display: grid; gap: 6px; margin: 0; }
+.fm-devices-row > li { min-width: 0; }
+.fm-devices-row .fm-avatar { width: 30px; height: 30px; }
+.fm-devices-row .fm-list-aside { max-width: 48%; overflow-wrap: anywhere; }
+.fm-devices-row .fm-hide-sm { display: none; }
+
+@media (max-width: 640px) {
+	.fm-stat-grid,
+	.fm-dev-stats { grid-template-columns: 1fr; }
+	.fm-stat-cell + .fm-stat-cell { padding-left: 0; border-left: 0; border-top: 1px solid var(--fm-sep); padding-top: 16px; }
+}

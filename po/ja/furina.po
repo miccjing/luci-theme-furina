@@ -1,0 +1,324 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ja\n"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "%d cores"
+msgstr "%d コア"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "%d min"
+msgstr "%d 分"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "%d on Wi-Fi"
+msgstr "Wi-Fi 接続 %d 台"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "%d s average"
+msgstr "直近 %d 秒の平均"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "%dd %dh"
+msgstr "%d 日 %d 時間"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "%dh %dm"
+msgstr "%d 時間 %d 分"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "%ds ago"
+msgstr "%d 秒前"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "%s device"
+msgstr "%s デバイス"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "%s left"
+msgstr "残り %s"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "<1 min"
+msgstr "1 分未満"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Appearance"
+msgstr "外観"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Auto"
+msgstr "自動"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Cache"
+msgstr "キャッシュ"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Camera"
+msgstr "カメラ"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "click to switch"
+msgstr "クリックで切り替え"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Collapse sidebar"
+msgstr "サイドバーを折りたたむ"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Computer"
+msgstr "パソコン"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Connected over Wi-Fi"
+msgstr "Wi-Fi で接続"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Connections"
+msgstr "接続数"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "CPU"
+msgstr "CPU"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Dark"
+msgstr "ダーク"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Device speeds"
+msgstr "端末の通信速度"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Device speeds use existing traffic statistics. Only traffic observed by this router is included."
+msgstr "端末の通信速度は既存の通信統計を使用します。このルーターで観測された通信のみが対象です。"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "DHCP client"
+msgstr "DHCP クライアント"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "DHCP lease"
+msgstr "DHCP リース"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Discovered devices"
+msgstr "検出したデバイス"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Download"
+msgstr "ダウンロード"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Expand sidebar"
+msgstr "サイドバーを展開"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Free"
+msgstr "空き"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Game console"
+msgstr "ゲーム機"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Gateway"
+msgstr "ゲートウェイ"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Hide detailed status"
+msgstr "詳細なステータスを隠す"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Interfaces"
+msgstr "インターフェイス"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Known to this router"
+msgstr "このルーターが把握しているデバイス"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "LAN IP"
+msgstr "LAN IP"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Language"
+msgstr "言語"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Light"
+msgstr "ライト"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Live Traffic"
+msgstr "リアルタイム通信量"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Load average"
+msgstr "ロードアベレージ"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Log out"
+msgstr "ログアウト"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Manage"
+msgstr "管理"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "May include offline devices."
+msgstr "オフラインのデバイスが含まれる場合があります。"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Memory"
+msgstr "メモリ"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Menu"
+msgstr "メニュー"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Neighbor entry"
+msgstr "近隣情報"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Network devices"
+msgstr "ネットワークデバイス"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "No devices yet"
+msgstr "デバイスはまだありません"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Now"
+msgstr "現在"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "of %s max"
+msgstr "最大 %s"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Offline"
+msgstr "オフライン"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Online"
+msgstr "オンライン"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Overview"
+msgstr "概要"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Phone"
+msgstr "スマートフォン"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "PPPoE"
+msgstr "PPPoE"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Printer"
+msgstr "プリンター"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Private"
+msgstr "プライベート"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Randomised MAC address"
+msgstr "ランダムな MAC アドレス"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Resources"
+msgstr "リソース"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Show detailed status"
+msgstr "詳細なステータスを表示"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Since %s"
+msgstr "%s から"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Smart device"
+msgstr "スマートデバイス"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Speaker"
+msgstr "スピーカー"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Static address"
+msgstr "静的アドレス"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Storage"
+msgstr "ストレージ"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Tablet"
+msgstr "タブレット"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Temperature"
+msgstr "温度"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Total received"
+msgstr "総受信量"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Total sent"
+msgstr "総送信量"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Traffic interface"
+msgstr "通信量のインターフェイス"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "TV"
+msgstr "テレビ"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Unavailable"
+msgstr "利用不可"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Unknown device"
+msgstr "不明なデバイス"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Unmanaged"
+msgstr "管理なし"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Upload"
+msgstr "アップロード"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Uptime"
+msgstr "稼働時間"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Used"
+msgstr "使用中"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Waiting for next sample"
+msgstr "次の測定を待機中"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "WAN IP"
+msgstr "WAN IP"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "WAN IPv6"
+msgstr "WAN IPv6"
+
+#: htdocs/luci-static/furina/js/theme.js
+msgid "Wi-Fi"
+msgstr "Wi-Fi"

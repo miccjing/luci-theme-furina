@@ -9,7 +9,6 @@
 [English](README.md) · **简体中文**
 
 
-**[上游在线演示](https://mrjoechen.github.io/luci-theme-furina/) · [English demo](https://mrjoechen.github.io/luci-theme-furina/?lang=en)**
 
 
 </div>
@@ -17,6 +16,16 @@
 ## 主题资源
 
 SVG 标志位于 `htdocs/luci-static/furina/icons/`，本地 WebP 壁纸与头像位于 `htdocs/luci-static/furina/images/`。桌面、平板和手机均显示壁纸。
+
+## 主题截图
+
+截图来自本地预览，使用模拟数据。
+
+![概览](docs/screenshots/overview.webp)
+
+![设置](docs/screenshots/settings.webp)
+
+![登录](docs/screenshots/login.webp)
 
 ## 功能
 
@@ -51,7 +60,7 @@ make package/luci-theme-furina/compile V=s
 
 ## 声明
 
-- 上游主题为 [mrjoechen/luci-theme-furina](https://github.com/mrjoechen/luci-theme-furina)。衍生代码声明见 [NOTICE](NOTICE)。
+- 上游主题为 [mrjoechen/luci-theme-carbon](https://github.com/mrjoechen/luci-theme-carbon)。衍生代码声明见 [NOTICE](NOTICE)。
 - 品牌图标：[Simple Icons](https://simpleicons.org)（CC0 1.0），所有商标归各自所有者。
 - MAC 厂商前缀：IEEE Registration Authority MA-L 注册表。
 - 组件行为参照官方 `luci-theme-bootstrap`。

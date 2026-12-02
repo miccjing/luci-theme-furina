@@ -10,7 +10,6 @@ A clean, glass-style LuCI theme for OpenWrt — built for everyday users.
 
 
 
-**[Upstream live demo](https://mrjoechen.github.io/luci-theme-furina/) · [English demo](https://mrjoechen.github.io/luci-theme-furina/?lang=en)**
 
 
 </div>
@@ -18,6 +17,18 @@ A clean, glass-style LuCI theme for OpenWrt — built for everyday users.
 ## Theme assets
 
 The packaged SVG logo is in `htdocs/luci-static/furina/icons/`. Local WebP wallpapers and portraits are in `htdocs/luci-static/furina/images/`. The wallpaper is available on desktop, tablet and phone.
+
+## Screenshots
+
+Local preview with simulated data.
+
+![Overview](docs/screenshots/overview.webp)
+
+![Settings](docs/screenshots/settings.webp)
+
+![Login](docs/screenshots/login.webp)
+
+Furina is derived from [luci-theme-carbon](https://github.com/mrjoechen/luci-theme-carbon). See [NOTICE](NOTICE).
 
 ## Features
 

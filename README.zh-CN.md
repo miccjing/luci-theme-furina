@@ -4,18 +4,13 @@
 
 # luci-theme-furina
 
-简洁的毛玻璃风格 OpenWrt LuCI 主题，为每一个人设计。
-
 [English](README.md) · **简体中文**
-
-
-
 
 </div>
 
-## 主题资源
+Furina 是 OpenWrt / ImmortalWrt 的 **LuCI 管理界面主题**。它给现有的 LuCI 页面换上带壁纸的毛玻璃布局、可折叠侧栏和明暗模式，并在「状态 → 概览」集中展示接口流量、系统资源和已发现设备。桌面、平板和手机使用同一套界面。
 
-SVG 标志位于 `htdocs/luci-static/furina/icons/`，本地 WebP 壁纸与头像位于 `htdocs/luci-static/furina/images/`。桌面、平板和手机均显示壁纸。
+壁纸和头像位于 `htdocs/luci-static/furina/img/`。
 
 ## 主题截图
 

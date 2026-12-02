@@ -4,19 +4,13 @@
 
 # luci-theme-furina
 
-A clean, glass-style LuCI theme for OpenWrt — built for everyday users.
-
 **English** · [简体中文](README.zh-CN.md)
-
-
-
-
 
 </div>
 
-## Theme assets
+Furina is a **LuCI administration theme** for OpenWrt and ImmortalWrt. It gives existing LuCI pages a wallpaper-backed glass layout, a collapsible sidebar, and light and dark modes. Its Status → Overview dashboard brings interface traffic, system resources, and discovered devices together on desktop, tablet, and phone.
 
-The packaged SVG logo is in `htdocs/luci-static/furina/icons/`. Local WebP wallpapers and portraits are in `htdocs/luci-static/furina/images/`. The wallpaper is available on desktop, tablet and phone.
+Wallpapers and the overview avatar are stored in `htdocs/luci-static/furina/img/`.
 
 ## Screenshots
 

@@ -148,6 +148,13 @@
 	 * Icons (24×24, stroke = currentColor)
 	 * ------------------------------------------------------------------ */
 	const ICONS = {
+		'e5-dashboard': '<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M10 9v11M14 16l2-3 2 2"/>',
+		'e5-antenna': '<path d="M12 11v9m-3 0h6M8 6a5.7 5.7 0 0 0 0 8m8-8a5.7 5.7 0 0 1 0 8M5 3a10 10 0 0 0 0 14M19 3a10 10 0 0 1 0 14"/><circle cx="12" cy="10" r="1"/>',
+		'e5-sim': '<path d="M7 3h7l4 4v14H6V4a1 1 0 0 1 1-1Z"/><rect x="9" y="10" width="6" height="7" rx="1"/><path d="M9 13.5h6"/>',
+		'e5-sms': '<path d="M5 5h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H9l-5 4v-5a2 2 0 0 1-1-2V7a2 2 0 0 1 2-2Z"/><path d="M7 9h10m-10 4h7"/>',
+		'e5-bluetooth': '<path d="M12 3l5 5-10 8m5 5l5-5L7 8m5-5v18"/>',
+		'e5-cellular': '<path d="M4 19v-3m5 3v-6m5 6V9m5 10V5"/>',
+		'e5-console': '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18m-14 3 2 2-2 2m5 0h4"/>',
 		furina: '<path d="M8.5 5h9v2.6h-6.2v3.4H16v2.6h-4.7v5H8.5z"/><circle cx="18" cy="6.5" r="1.5" fill="currentColor" stroke="none"/>',
 		gauge: '<path d="M4.5 16a7.5 7.5 0 1 1 15 0"/><path d="M12 16l3.5-4.5"/><circle cx="12" cy="16" r="1.3" fill="currentColor" stroke="none"/>',
 		globe: '<circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.4 2.5 3.5 5.3 3.5 8.5s-1.1 6-3.5 8.5c-2.4-2.5-3.5-5.3-3.5-8.5s1.1-6 3.5-8.5z"/>',
@@ -248,7 +255,7 @@
 
 	/* Top-level LuCI menu categories → line icon */
 	const CATEGORY_ICON = {
-		status: 'gauge', system: 'gear', services: 'grid', network: 'globe', vpn: 'lock',
+		home: 'e5-dashboard', modem: 'e5-antenna', status: 'gauge', system: 'gear', services: 'grid', network: 'globe', vpn: 'lock',
 		nas: 'disk', statistics: 'chart', control: 'shield', docker: 'docker', logout: 'logout'
 	};
 
@@ -303,6 +310,16 @@
 	   (Docker → config / images / networks / volumes / events …). Checked
 	   before PAGE_ICON; add a category here rather than special cases below. */
 	const CATEGORY_PAGE_ICON = {
+		status: { modemmanager: 'e5-cellular', powermon: 'zap' },
+		modem: {
+			sim: 'e5-sim', locks: 'lock', sms: 'e5-sms', forward: 'send',
+			at: 'terminal', traffic: 'chart', device: 'modemat', settings: 'sliders',
+			apn: 'link', cpu: 'iot', sounds: 'bell'
+		},
+		services: {
+			'e5-bluetooth': 'e5-bluetooth', 'e5-infoscreen': 'tv',
+			'xray-router': 'nodes', ttyd: 'e5-console'
+		},
 		docker: {
 			config: 'sliders', overview: 'gauge', containers: 'box', images: 'layers',
 			networks: 'nodes', volumes: 'disk', events: 'pulse'
